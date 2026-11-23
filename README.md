@@ -80,3 +80,8 @@ The level-specific functions (`logger_debug`, `logger_log`, `logger_info`,
 dynamically. These logging functions return `0` on success and `-1` for an
 invalid level, a `NULL` format, or a time-generation or output error. Each
 successful call appends a newline and flushes the output stream.
+
+## Documentation
+
+See the [project documentation](https://yigithsyn.github.io/logger/) for build
+instructions, API reference, CLI usage, CMake integration, and release notes.

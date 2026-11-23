@@ -7,7 +7,7 @@ CLI_BINARY = build/logger
 TEST_BINARY = build/test_logger
 OBJECT = build/logger.o
 
-.PHONY: all test clean
+.PHONY: all test clean docs docs-serve
 
 all: $(LIBRARY) $(CLI_BINARY)
 
@@ -29,6 +29,14 @@ $(TEST_BINARY): tests/test_logger.c $(LIBRARY) include/logger.h
 
 test: $(TEST_BINARY)
 	./$(TEST_BINARY)
+
+docs:
+	python -m pip install -r docs/requirements.txt
+	python -m mkdocs build --strict
+
+docs-serve:
+	python -m pip install -r docs/requirements.txt
+	python -m mkdocs serve
 
 clean:
 	rm -rf build

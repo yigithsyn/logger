@@ -1,0 +1,22 @@
+site_name: logger
+site_description: A small, dependency-free C logging library
+site_url: https://yigithsyn.github.io/logger/
+repo_url: https://github.com/yigithsyn/logger
+repo_name: yigithsyn/logger
+
+docs_dir: docs/public
+hooks:
+  - docs/hooks.py
+
+theme:
+  name: readthedocs
+
+nav:
+  - Overview: index.md
+  - Build and install: getting-started.md
+  - C API: api.md
+  - Command-line interface: cli.md
+  - CMake integration: cmake-integration.md
+  - Releases: releases.md
+
+strict: true
